@@ -10,10 +10,10 @@
 class Sipgrep < Formula
   desc "Capture, display and troubleshoot SIP signaling (sngrep and sipgrep in one)"
   homepage "https://github.com/sipcapture/sipgrep"
-  url "https://github.com/sipcapture/sipgrep/archive/refs/tags/3.0.1.tar.gz"
-  sha256 "50e35752c641cb226022cdbd2da32f19b61300a5ef470e9123f30ef01e774e6f"
+  url "https://github.com/sipcapture/sipgrep/archive/refs/tags/3.0.3.tar.gz"
+  sha256 "a366a940f3788161213c725b3bc0d1b72c77e17253553c18d048ca9877cb4398"
   license "GPL-3.0-or-later"
-  head "https://github.com/sipcapture/sipgrep.git", branch: "3.0"
+  head "https://github.com/sipcapture/sipgrep.git", branch: "master"
 
   depends_on "go" => :build
 
